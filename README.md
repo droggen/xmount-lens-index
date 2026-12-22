@@ -14,4 +14,4 @@ The whole application is `index.html`: no build step, no server code and no depe
 
 ## License
 
-[MIT](LICENSE)
+The [MIT license](LICENSE) covers the code. Distortion figures marked "Lensfun raw calibration" are derived from the [Lensfun](https://github.com/lensfun/lensfun) database, licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
