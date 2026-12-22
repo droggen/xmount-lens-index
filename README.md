@@ -11,3 +11,7 @@ A filterable, sortable index of 397 lenses for Fujifilm X-mount cameras: Fujinon
 ## Development
 
 The whole application is `index.html`: no build step, no server code and no dependencies apart from the Archivo font from Google Fonts. The lens data is the `RAW` array and the distortion data is the `DIST` object. To run it locally, open the file in a browser.
+
+## License
+
+[MIT](LICENSE)
